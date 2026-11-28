@@ -2,7 +2,7 @@
 
 # 🐍 Python -×- MOIZ
 
-### `print("Hello, World!")` → `Building My Future`
+### `print("Hello World!")` → `Building My Future`
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=600&lines=Learning+Python+One+Step+At+A+Time;Writing+Code.+Making+Mistakes.+Learning.;This+Is+Where+My+Journey+Begins.+" alt="Typing SVG" />
 
